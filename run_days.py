@@ -6,11 +6,13 @@ from parser.parser import read_grid, read_list_grid, read_line, read_line_blocks
 
 import template.template
 import day_01_dusty_shed.sol as day_01
+import day_02_farmland.sol as day_02
 
 day_information = {
 # # DAY: (p1, p2, input_fn, [input_fn2], "dir")
     #0: (template.template.part1, template.template.part2, read_lines, read_line_blocks, "template"),
     1: (day_01.part1, day_01.part2, read_lines, "day_01_dusty_shed"),
+    2: (day_02.part1, day_02.part2, read_line, "day_02_farmland"),
 
 }
 
