@@ -31,17 +31,13 @@ def part2(grid):
     n = len(grid)
     assert len(grid[0]) == n
     numSquares = 0
+    # To make this faster, be more intelligent about which pairs of points we check.
+    # Easy first step is to sort prevSquares by x position to only iterate on the ones we need
 
     prevSquares = []
     for r in range(n):
         for c in range(n):
             if grid[r][c] == '#':
-                # for prevR, prevC in prevSquares:
-                #     dr, dc = r - prevR, c - prevC
-                    # 90 degrees ccw rotation
-                    # Not 100% on this
-                    # otherDr, otherDc = dc, -dr
-
                 cur = Point2D(r, c)
                 for prev in prevSquares:
                     if prev.y >= cur.y: continue
@@ -53,7 +49,6 @@ def part2(grid):
                     if 0 <= p1.x < n and 0 <= p1.y < n and 0 <= p2.x < n and 0 <= p2.y < n and grid[p1.x][p1.y] == '#' and grid[p2.x][p2.y] == '#':
                         numSquares += 1
 
-                # prevSquares.append((r, c))
                 prevSquares.append(cur)
     return numSquares
 
