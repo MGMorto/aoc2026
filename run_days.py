@@ -8,6 +8,7 @@ import template.template
 import day_01_dusty_shed.sol as day_01
 import day_02_farmland.sol as day_02
 import day_03_foggy_forest.sol as day_03
+import day_04_perilous_peer.sol as day_04
 
 day_information = {
 # # DAY: (p1, p2, input_fn, [input_fn2], "dir")
@@ -15,6 +16,7 @@ day_information = {
     1: (day_01.part1, day_01.part2, read_lines, "day_01_dusty_shed"),
     2: (day_02.part1, day_02.part2, read_line, "day_02_farmland"),
     3: (day_03.part1, day_03.part2, read_grid, "day_03_foggy_forest"),
+    4: (day_04.part1, day_04.part2, read_lines, "day_04_perilous_peer"),
 
 }
 
